@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Medical Health Expo",
+    "slug": "medical-health-expo-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "medicalhealthexpo",
+    "plugins": ["expo-router"]
+  }
+}

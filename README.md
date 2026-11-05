@@ -1,36 +1,24 @@
-# Medical Health App
+# Medical-Health-Expo-Starter
 
-Android application project based on Kotlin and Jetpack Compose.
+A minimal Expo + React Native + TypeScript starter for a medical health expo app.
 
-## Open the project
-1. Extract this ZIP archive.
-2. Open Android Studio.
-3. Choose **Open** and select the extracted `Medical-Health-App` folder
-   (the folder containing `settings.gradle.kts`).
-4. Wait for Gradle sync to finish.
-5. Run the `app` configuration on an Android emulator or connected phone.
+## Setup
 
-## Technology
-- Kotlin
-- Android SDK
-- Jetpack Compose
-- Material 3
-- Navigation Compose
+1. Install Node.js (LTS).
+2. Install dependencies:
 
-## Important
-This is a starter project. The Figma screens, images, and full app functionality
-still need to be implemented from the supplied design references.
+   ```bash
+   npm install
+   ```
 
-## GitHub
-Create a public repository named `Medical-Health-App`, then from this folder run:
+3. Start Expo:
 
-```bash
-git init
-git add .
-git commit -m "Initial Android project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Medical-Health-App.git
-git push -u origin main
-```
+   ```bash
+   npx expo start
+   ```
 
-Replace `YOUR-USERNAME` with the GitHub account that owns the repository.
+## Structure
+
+- `src/app/` — Expo Router screens and layout
+- `button.tsx` — reusable button component
+- `App.tsx` — Expo Router entry
