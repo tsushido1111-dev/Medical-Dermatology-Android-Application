@@ -1,24 +1,48 @@
-# Medical-Health-Expo-Starter
+# Medical Dermatology — Expo React Native
 
-A minimal Expo + React Native + TypeScript starter for a medical health expo app.
+Учебный мобильный прототип приложения дерматологического центра. Интерфейс переведён на русский язык; внутри сохранены экраны и визуальные материалы исходного шаблона.
 
-## Setup
+## Требования
+- Node.js LTS
+- npm
+- Expo Go на телефоне или Android Emulator
 
-1. Install Node.js (LTS).
-2. Install dependencies:
+## Запуск в VS Code (Windows PowerShell)
 
-   ```bash
-   npm install
-   ```
+```powershell
+npm.cmd install
+npx.cmd expo start -c
+```
 
-3. Start Expo:
+Откройте Expo Go и отсканируйте QR-код. Для запуска веб-версии:
 
-   ```bash
-   npx expo start
-   ```
+```powershell
+npm.cmd run web
+```
 
-## Structure
+Проверка TypeScript:
 
-- `src/app/` — Expo Router screens and layout
-- `button.tsx` — reusable button component
-- `App.tsx` — Expo Router entry
+```powershell
+npm.cmd run typecheck
+```
+
+## Что реализовано
+- Стартовый экран и демонстрационные формы входа/регистрации
+- Главная страница, список врачей, поиск и фильтр
+- Карточки специалистов и избранное
+- Выбор даты и времени, форма данных пациента
+- Демонстрационное подтверждение записи без реального списания денег
+- Список записей, профиль, настройки, уведомления, сообщения и справка
+- Русскоязычные подписи интерфейса
+
+## Важно: ограничения прототипа
+Это UI-прототип для учебного проекта, а не готовая медицинская информационная система. Авторизация, сообщения, уведомления и записи пока работают локально в состоянии приложения и сбрасываются после перезапуска. Сервер, база данных, SMS/email-подтверждение и настоящий платёжный шлюз не подключены. Не вводите реальные пароли, медицинские сведения или данные банковских карт.
+
+## Структура
+- `src/app/index.tsx` — экраны и демонстрационная логика приложения
+- `src/app/_layout.tsx` — корневой Expo Router layout
+- `button.tsx` — переиспользуемая кнопка
+- `assets/design-reference/` — исходные изображения-референсы
+
+## GitHub для команды
+Не добавляйте `node_modules`, `.expo` или секреты в Git. Каждый участник создаёт отдельную ветку, делает commit и pull request в общую ветку.

@@ -1,19 +1,49 @@
-import { Pressable, Text, StyleSheet } from 'react-native';
+import React from 'react';
+import { Pressable, Text, StyleSheet, ViewStyle, TextStyle } from 'react-native';
 
-type ButtonProps = {
+type Props = {
   title: string;
-  onPress?: () => void;
+  onPress: () => void;
+  variant?: 'primary' | 'secondary' | 'outline';
+  style?: ViewStyle;
+  textStyle?: TextStyle;
+  disabled?: boolean;
 };
 
-export default function Button({ title, onPress }: ButtonProps) {
+export default function AppButton({
+  title, onPress, variant = 'primary', style, textStyle, disabled = false
+}: Props) {
   return (
-    <Pressable onPress={onPress} style={styles.button}>
-      <Text style={styles.text}>{title}</Text>
+    <Pressable
+      accessibilityRole="button"
+      onPress={onPress}
+      disabled={disabled}
+      style={[
+        styles.base,
+        variant === 'primary' && styles.primary,
+        variant === 'secondary' && styles.secondary,
+        variant === 'outline' && styles.outline,
+        disabled && styles.disabled,
+        style
+      ]}
+    >
+      <Text style={[
+        styles.text,
+        variant === 'secondary' && styles.secondaryText,
+        variant === 'outline' && styles.outlineText,
+        textStyle
+      ]}>{title}</Text>
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  button: { backgroundColor: '#176B87', padding: 14, borderRadius: 10, alignItems: 'center' },
-  text: { color: '#fff', fontWeight: '600' },
+  base: { minHeight: 48, borderRadius: 14, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 18 },
+  primary: { backgroundColor: '#245CFF' },
+  secondary: { backgroundColor: '#EAF0FF' },
+  outline: { backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#DCE5FF' },
+  disabled: { opacity: 0.5 },
+  text: { color: '#FFFFFF', fontSize: 14, fontWeight: '700' },
+  secondaryText: { color: '#245CFF' },
+  outlineText: { color: '#245CFF' }
 });

@@ -1,5 +1,7 @@
-# Project guidance
+# Project notes
 
-- Use TypeScript for application code.
-- Keep screens in `src/app/`.
-- Prefer reusable UI components in the project root or a future `src/components/` directory.
+- Expo + React Native + TypeScript project.
+- Expo Router routes live in `src/app/` for this starter layout.
+- Shared UI is in root `button.tsx` and `src/components/`.
+- Figma export screenshots are stored in `assets/design-reference/`.
+- Run `npm install` then `npx expo start`.

@@ -1,1 +1,1 @@
-// Entry point for shared exports.
+import 'expo-router/entry';
