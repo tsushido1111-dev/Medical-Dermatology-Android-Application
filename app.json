@@ -1,19 +1,17 @@
 {
   "expo": {
     "name": "Medical Dermatology",
-    "slug": "medical-dermatology-app",
-    "scheme": "medicaldermatology",
-    "version": "1.0.0",
+    "slug": "medical-dermatology",
+    "version": "2.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "scheme": "medicaldermatology",
     "plugins": ["expo-router"],
-    "experiments": { "typedRoutes": false },
     "android": {
-      "package": "com.medicaldermatology.app",
-      "adaptiveIcon": { "backgroundColor": "#245CFF" }
+      "package": "com.medical.dermatology"
     },
-    "ios": { "bundleIdentifier": "com.medicaldermatology.app" },
-    "web": { "bundler": "metro" }
+    "ios": {
+      "bundleIdentifier": "com.medical.dermatology"
+    }
   }
 }

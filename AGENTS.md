@@ -1,7 +1,9 @@
-# Project notes
+# Project guidance
 
-- Expo + React Native + TypeScript project.
-- Expo Router routes live in `src/app/` for this starter layout.
-- Shared UI is in root `button.tsx` and `src/components/`.
-- Figma export screenshots are stored in `assets/design-reference/`.
-- Run `npm install` then `npx expo start`.
+- This is an Expo + React Native + TypeScript application.
+- Keep the interface language Russian.
+- Route files belong in `src/app`.
+- Reusable UI belongs in `src/components`.
+- Theme tokens belong in `src/constants`.
+- Do not commit `node_modules` or `.expo`.
+- Payment is a demo flow only; never claim a real charge occurred.
