@@ -32,7 +32,7 @@ export default function HomeScreen() {
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("Все");
   const [appointments, setAppointments] = useState<Appointment[]>([
-    { id: "A-1024", doctorId: "1", doctorName: doctors[0].name, specialty: doctors[0].specialty, date: "14 ноября, пятница", time: "12:30", price: 8500, status: "Подтверждена" }
+    { id: "A-1024", doctorId: "1", doctorName: doctors[0].name, specialty: doctors[0].specialty, date: "14 ноября, пятница", time: "12:30", price: 8500, service: "Консультация", status: "Подтверждена" }
   ]);
   const [settings, setSettings] = useState<NoticeSettings>(initialSettings);
   const [fullName, setFullName] = useState("Александр Иванов");
@@ -56,7 +56,7 @@ export default function HomeScreen() {
       id: `A-${Math.floor(1000 + Math.random() * 9000)}`,
       doctorId: selectedDoctor.id, doctorName: selectedDoctor.name,
       specialty: selectedDoctor.specialty, date: selectedDate,
-      time: selectedTime, price: selectedDoctor.price, status: "Подтверждена"
+      time: selectedTime, price: selectedDoctor.price, service: "Консультация", status: "Подтверждена"
     };
     setAppointments(prev => [item, ...prev]);
     setPaid(true);
@@ -335,3 +335,4 @@ const styles = StyleSheet.create({
   inputLabel: { color: colors.ink, fontSize: 12, fontWeight: "800", marginTop: 12, marginBottom: 7 },
   input: { backgroundColor: colors.background, borderRadius: 13, paddingHorizontal: 13, height: 48, color: colors.ink, fontSize: 13 },
 });
+
