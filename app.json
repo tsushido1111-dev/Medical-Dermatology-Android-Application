@@ -1,5 +1,6 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "Skin First",
     "slug": "skin-first-dermatology",
     "version": "2.0.0",
@@ -12,3 +13,20 @@
     "android": {"package": "com.skinfirst.dermatology"}
   }
 }
+=======
+    "name": "Medical Dermatology",
+    "slug": "medical-dermatology",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "medicaldermatology",
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.medical.dermatology"
+    },
+    "ios": {
+      "bundleIdentifier": "com.medical.dermatology"
+    }
+  }
+}
+>>>>>>> 26273ce13cc1cd9197392c834acf9730c23a71bf

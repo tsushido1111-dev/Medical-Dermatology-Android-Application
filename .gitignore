@@ -2,5 +2,11 @@ node_modules/
 .expo/
 dist/
 web-build/
+<<<<<<< HEAD
 *.log
 .env
+=======
+.env
+.DS_Store
+*.log
+>>>>>>> 26273ce13cc1cd9197392c834acf9730c23a71bf
