@@ -43,8 +43,7 @@ export default function Home() {
 
       <View style={s.banner}>
         <Text style={s.bannerTag}>SKIN FIRST CLINIC</Text>
-        <Text style={s.bannerTitle}>Забота о коже —{'
-'}забота о себе</Text>
+        <Text style={s.bannerTitle}>Забота о коже —{'\n'}забота о себе</Text>
         <Text style={s.bannerSub}>Подберите специалиста и запишитесь на консультацию онлайн</Text>
         <Button title="Найти врача" onPress={() => r.push('/(tabs)/doctors')} style={{ alignSelf: 'flex-start', paddingHorizontal: 24 }} />
       </View>
