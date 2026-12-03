@@ -1,3 +1,0 @@
-import React from 'react';import {Text,TextInput,View,StyleSheet,TextInputProps} from 'react-native';import {theme} from '@/constants/theme';
-export function InputField({label,...props}:TextInputProps&{label:string}){return <View style={s.wrap}><Text style={s.label}>{label}</Text><TextInput placeholderTextColor="#AAB5CA" style={s.input} autoCapitalize="none" {...props}/></View>}
-const s=StyleSheet.create({wrap:{marginTop:16},label:{fontSize:13,fontWeight:'700',color:theme.ink,marginBottom:8},input:{backgroundColor:'#EEF2FF',borderRadius:12,paddingHorizontal:15,paddingVertical:14,color:theme.ink,fontSize:14,borderWidth:1,borderColor:'#E3E9FA'}});
