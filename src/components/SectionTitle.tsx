@@ -1,6 +1,6 @@
-import React from "react";
-import { Text, View, Pressable, StyleSheet } from "react-native";
-import { theme } from "@/constants/theme";
+import React from 'react';
+import { Text, View, Pressable, StyleSheet } from 'react-native';
+import { theme } from '@/constants/theme';
 
 type SectionTitleProps = {
   title: string;
@@ -15,9 +15,9 @@ export function SectionTitle({ title, action, onAction }: SectionTitleProps) {
       {action ? (
         onAction ? (
           <Pressable onPress={onAction}>
-            {typeof action === "string" ? <Text style={s.action}>{action}</Text> : action}
+            {typeof action === 'string' ? <Text style={s.action}>{action}</Text> : action}
           </Pressable>
-        ) : typeof action === "string" ? (
+        ) : typeof action === 'string' ? (
           <Text style={s.action}>{action}</Text>
         ) : (
           action
@@ -29,20 +29,20 @@ export function SectionTitle({ title, action, onAction }: SectionTitleProps) {
 
 const s = StyleSheet.create({
   row: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
     marginTop: 18,
     marginBottom: 12,
   },
   title: {
     fontSize: 17,
-    fontWeight: "800",
+    fontWeight: '800',
     color: theme.ink,
   },
   action: {
     fontSize: 13,
-    fontWeight: "600",
+    fontWeight: '600',
     color: theme.blue,
   },
 });
