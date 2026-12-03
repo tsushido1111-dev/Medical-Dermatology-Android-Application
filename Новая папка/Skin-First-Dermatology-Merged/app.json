@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Skin First",
+    "slug": "skin-first-dermatology",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "skinfirst",
+    "plugins": ["expo-router"],
+    "experiments": {"typedRoutes": true},
+    "ios": {"supportsTablet": true},
+    "android": {"package": "com.skinfirst.dermatology"}
+  }
+}
