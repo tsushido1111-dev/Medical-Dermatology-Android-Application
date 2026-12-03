@@ -1,0 +1,2 @@
+import React,{useEffect} from 'react';import {ActivityIndicator,View} from 'react-native';import {Redirect} from 'expo-router';import {useApp} from '@/context/AppContext';
+export default function Index(){const {user,loading}=useApp();if(loading)return <View style={{flex:1,alignItems:'center',justifyContent:'center'}}><ActivityIndicator color="#2864F0" size="large"/></View>;return <Redirect href={user?'/(tabs)':'/(auth)/welcome'}/>}

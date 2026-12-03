@@ -1,0 +1,2 @@
+import React from 'react';import {Text,View,StyleSheet} from 'react-native';import {theme} from '@/constants/theme';
+export function SectionTitle({title,action}:{title:string;action?:React.ReactNode}){return <View style={s.row}><Text style={s.title}>{title}</Text>{action}</View>};const s=StyleSheet.create({row:{flexDirection:'row',justifyContent:'space-between',alignItems:'center',marginTop:18,marginBottom:12},title:{fontSize:17,fontWeight:'800',color:theme.ink}});
